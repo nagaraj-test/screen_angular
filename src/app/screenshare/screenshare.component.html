@@ -1,0 +1,28 @@
+<div class="card">
+  <h2>Start a Session</h2>
+  <div class="row">
+    <input placeholder="Search employee" [(ngModel)]="query" (input)="search()" />
+    <button (click)="search()">Search</button>
+  </div>
+  <div *ngIf="employees.length">
+    <p>Results:</p>
+    <div *ngFor="let emp of employees" class="row">
+      <span class="badge">{{emp.name}} • {{emp.email}}</span>
+      <button (click)="invite(emp.id)">Invite</button>
+    </div>
+  </div>
+
+  <hr />
+  <div class="row">
+    <button (click)="startShare()">Share Screen</button>
+    <button (click)="stopShare()">Stop</button>
+  </div>
+  <video #video autoplay playsinline muted></video>
+</div>
+
+<div class="card" *ngIf="pendingInviteFrom">
+  <p><strong>{{pendingInviteFrom}}</strong> invited you to view their screen.</p>
+  <button (click)="acceptInvite()">Join</button>
+  <button (click)="declineInvite()">Decline</button>
+</div>
+

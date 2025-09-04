@@ -1,0 +1,8 @@
+body { font-family: Arial, Helvetica, sans-serif; margin: 0; padding: 0; background:#f7f7fb; }
+.container { max-width: 980px; margin: 2rem auto; padding: 1rem; }
+.card { background: #fff; padding: 1rem; border-radius:8px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+.row { display:flex; gap:0.5rem; align-items:center; margin-bottom:0.5rem; }
+button { padding:0.5rem 0.8rem; border-radius:6px; border:1px solid #ccc; cursor:pointer; }
+input { padding:0.5rem; border-radius:6px; border:1px solid #ddd; }
+video { width:100%; max-height:60vh; background:#000; border-radius:6px; }
+
